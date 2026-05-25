@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProWeb - Professional Raqamli Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./stayles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Pro<span>Web</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Asosiy</a></li>
+                <li><a href="#services">Xizmatlar</a></li>
+                <li><a href="#portfolio">Portfoliolar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobileMenu">
+                <i class="fas => fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <h1>Biznesingizni <br><span class="gradient-text">Raqamli Dunyoga</span> Olib Chiqing</h1>
+            <p>Zamonaviy dizayn, mukammal kod va yuqori tezlikka ega veb-saytlarni yaratamiz.</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">Ishlarimizni Ko'rish</a>
+                <a href="#contact" class="btn btn-secondary">Bog'lanish</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Raqamli marketing">
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="section-title">
+            <h2>Bizning Xizmatlar</h2>
+            <p>Sizga eng yaxshi sifatni taklif etamiz</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-box"><i class="fas fa-laptop-code"></i></div>
+                <h3>Web Dasturlash</h3>
+                <p>Mukammal va tezkor frontend hamda backend tizimlari.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fas fa-paint-brush"></i></div>
+                <h3>UI/UX Dizayn</h3>
+                <p>Foydalanuvchilarga qulay va zamonaviy interfeys dizaynlari.</p>
+            </div>
+            <div class="service-card">
+                <div class="icon-box"><i class="fas fa-chart-line"></i></div>
+                <h3>SEO Optimallashtirish</h3>
+                <p>Saytingizni Google qidiruv tizimida eng yuqori o'rinlarga chiqarish.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+        <div class="section-title">
+            <h2>Oxirgi Loyihalarimiz</h2>
+            <p>Biz amalga oshirgan ishlardan namunalar</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="Loyiha 1">
+                <div class="portfolio-overlay">
+                    <h4>E-Commerce Platforma</h4>
+                    <p>Onlayn do'kon loyihasi</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Loyiha 2">
+                <div class="portfolio-overlay">
+                    <h4>Fintech Dashboard</h4>
+                    <p>Moliyaviy tahlil tizimi</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=600&q=80" alt="Loyiha 3">
+                <div class="portfolio-overlay">
+                    <h4>Mobil Ilova</h4>
+                    <p>Yetkazib berish xizmati dizayni</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="section-title">
+            <h2>Biz bilan bog'laning</h2>
+            <p>Loyihangizni bugun muhokama qiling</p>
+        </div>
+        <div class="contact-container">
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Ismingiz" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Email manzilingiz" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" placeholder="Xabaringiz..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Xabarni yuborish</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 ProWeb Digital Studio. Hamma huquqlar himoyalangan.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-telegram"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./json.js"></script>
+</body>
+</html>
